@@ -18,4 +18,5 @@ def main():
 
 if __name__ == "__main__":
     assert "\n" not in ENTRY.strip() and len(ENTRY) <= 200
+    assert "production" in ENTRY
     main()
